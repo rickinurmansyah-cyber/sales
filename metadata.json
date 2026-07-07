@@ -1,0 +1,6 @@
+{
+  "name": "Smart Sales Profit Simulator",
+  "description": "Enterprise-grade vehicle sales profit simulator and calculation engine, featuring real-time leasing calculations, smart DP/discount recommendations, approval workflows, and a full interactive PRD specification viewer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
